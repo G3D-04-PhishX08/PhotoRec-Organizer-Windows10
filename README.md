@@ -4,6 +4,10 @@ PhotoRec Organizer es una utilidad grafica para Windows que analiza y organiza d
 
 El programa trabaja sobre copias: nunca renombra, mueve ni modifica los archivos originales.
 
+## Vista previa
+
+![Interfaz de PhotoRec Organizer](capturas.png)
+
 ## Que hace
 
 - Busca recursivamente archivos recuperados en una carpeta.
