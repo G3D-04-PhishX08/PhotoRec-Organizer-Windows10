@@ -1,0 +1,19 @@
+PHOTOREC ORGANIZER - VERSION CORREGIDA
+
+1. Extrae TODO el ZIP a una carpeta.
+2. Haz doble clic en INSTALAR_Y_ABRIR.bat.
+3. Espera a que termine la instalación.
+4. Selecciona la carpeta donde PhotoRec guardó los archivos.
+5. Selecciona otra carpeta como destino.
+6. Pulsa Analizar archivos.
+7. Pulsa Guardar informe Excel/CSV para crear el inventario.
+8. Cuando hayas revisado las propuestas, pulsa Copiar y organizar.
+
+IMPORTANTE:
+- Los archivos originales no se renombran ni se mueven.
+- DOCX se lee sin python-docx.
+- DOC antiguo requiere LibreOffice instalado.
+- PDF requiere PyMuPDF, que instala el BAT.
+- El informe CSV se genera siempre y se abre con Excel.
+- El XLSX se genera si openpyxl se instala correctamente.
+- Esta versión hace propuestas locales, no usa IA generativa.

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+Inventario_PhotoRec.csv
+Inventario_PhotoRec.xlsx
